@@ -4099,6 +4099,1414 @@ const CONTENT = {
      ]
     }
    ]
+  },
+  {
+   "id": "mt5",
+   "title": "Пробный тест 5",
+   "subtitle": "Формат ЕНТ",
+   "passages": {
+    "p": [
+     "The teenage polar explorer",
+     "Have you got any idea where you’ll be waking up on Christmas morning? Well, if everything goes to plan, teenager Parker Liautaud will be spending the day at the South Pole. For now, though, the nineteen-year-old Californian is in London, completing his preparations and seeking publicity for his adventure. I set out to meet him in the tent he had pitched in a glass box full of snow not far from London’s famous Tower Bridge. Inside the climate-controlled box, the temperature was well below freezing, and passing Londoners were all keen to climb inside to get a selfie with Parker. I was happier to chat out in the milder air of a September afternoon in the capital. Parker turned out to be not just a well-connected adventurer from a wealthy background, but a young man determined to raise the issue of climate change to a broader audience. While crossing the Antarctic ice from the continent’s coast to its pole, Parker and his co-explorer Doug Stoop will be carrying out vital scientific experiments to investigate the impact of global warming.\nDespite his youthful appearance, Parker is an experienced polar explorer. He grew up with an interest in the icy wastes and, even in his early teens, had a passion for protecting these last great wildernesses. That’s why he took advantage of the fact that his family was rich to finance trips to the Arctic and Antarctic. He wanted to see what was happening for himself, and to publicise the problems for the world to see.\nAs we finished our conversation, and he made his way back to the glass box, I wished him all the best. With luck, by the end of the year, he will have achieved his latest dream. So, in the end, what happened to Parker’s exhibition to the South Pole? Well, following a 560-kilometre trek on skis from the edge of Antarctica, the young man and his co-explorer Stoop reached their goal. It was the fastest human-powered trek from the coast to the South Pole, and Parker became the youngest man to ski to the Pole."
+    ]
+   },
+   "questions": [
+    {
+     "n": 1,
+     "explain": "approve of — одобрять.",
+     "type": "single",
+     "q": "The correct preposition",
+     "ctx": [
+      "To approve…"
+     ],
+     "options": [
+      "about",
+      "for",
+      "of",
+      "with"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 2,
+     "explain": "turn off — выключить (свет).",
+     "type": "single",
+     "q": "The correct phrasal verb",
+     "ctx": [
+      "Don’t forget to turn … the light before you leave the work."
+     ],
+     "options": [
+      "off",
+      "up",
+      "into",
+      "over"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 3,
+     "explain": "in practice — на практике.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "The app looks great, but ____ practice it’s fairly useless."
+     ],
+     "options": [
+      "in",
+      "to",
+      "of",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 4,
+     "explain": "come up with = придумать, изобрести → invented.",
+     "type": "single",
+     "q": "Synonym to the word",
+     "ctx": [
+      "Newton came up with the theory of gravity in a garden."
+     ],
+     "options": [
+      "studied",
+      "published",
+      "brought out",
+      "invented"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 5,
+     "explain": "come across — случайно найти.",
+     "type": "single",
+     "q": "The correct phrasal verb",
+     "ctx": [
+      "Find smth by accident"
+     ],
+     "options": [
+      "come across",
+      "come back",
+      "come down with",
+      "come up with"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 6,
+     "explain": "over — через что-то высокое (мост над рекой).",
+     "type": "single",
+     "q": "The correct preposition",
+     "ctx": [
+      "He rode … the bridge above the river and turned right."
+     ],
+     "options": [
+      "over",
+      "past",
+      "across",
+      "along"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 7,
+     "explain": "If only + Past Simple — сожаление о настоящем.",
+     "type": "single",
+     "q": "Appropriate situation",
+     "ctx": [
+      "If only I visited you more often!"
+     ],
+     "options": [
+      "perfect",
+      "present",
+      "future",
+      "past"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 8,
+     "explain": "so + adjective (good) + that clause.",
+     "type": "single",
+     "q": "The correct structure",
+     "ctx": [
+      "She’s so good (that) she could be a professional."
+     ],
+     "options": [
+      "so+noun+that clause",
+      "so+adverb+that clause",
+      "so+adjective+that clause",
+      "so+verb+that clause"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 9,
+     "explain": "in recent years — устойчивое выражение.",
+     "type": "single",
+     "q": "The correct preposition",
+     "ctx": [
+      "____ recent years"
+     ],
+     "options": [
+      "on",
+      "by",
+      "in",
+      "at"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 10,
+     "explain": "the Moon — единственный объект → the.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "The Earth looks beautiful from ___ Moon."
+     ],
+     "options": [
+      "a",
+      "an",
+      "the",
+      "-"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 11,
+     "explain": "multi- = много (multinational).",
+     "type": "single",
+     "q": "The meaning of multi-",
+     "ctx": [],
+     "options": [
+      "more",
+      "again",
+      "three",
+      "many"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 12,
+     "explain": "Let’s …, shall we? — хвостик после Let’s.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "Let’s go shopping tomorrow, … ."
+     ],
+     "options": [
+      "won’t you?",
+      "did we?",
+      "shall we?",
+      "do you?"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 13,
+     "explain": "for whom — предлог перед whom.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "The people for ___ this new housing development is planned are unhappy about the lack of public transport."
+     ],
+     "options": [
+      "what",
+      "whom",
+      "where",
+      "when"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 14,
+     "explain": "Расписание → Present Simple: starts.",
+     "type": "single",
+     "q": "The correct verb",
+     "ctx": [
+      "The wood sculpting class … at 9 a.m."
+     ],
+     "options": [
+      "starts",
+      "start",
+      "will start",
+      "is starting"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 15,
+     "explain": "used to + V — привычка в прошлом.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "I_____ play basketball every Saturday when I was a teenager."
+     ],
+     "options": [
+      "use to",
+      "used from",
+      "used to",
+      "used with"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 16,
+     "explain": "promise (that) … would — обещать.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "Mum_____ she would pick me up at 4 pm."
+     ],
+     "options": [
+      "promised",
+      "explained",
+      "invited",
+      "wanted"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 17,
+     "explain": "have to + be + V3: have to be built.",
+     "type": "single",
+     "q": "The correct passive form",
+     "ctx": [
+      "Jan has to build houses.",
+      "Houses … by Jan."
+     ],
+     "options": [
+      "have been built",
+      "have built",
+      "have to be built",
+      "were built"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 18,
+     "explain": "all of + pronoun (them).",
+     "type": "single",
+     "q": "The correct structure",
+     "ctx": [
+      "All of them had a good time."
+     ],
+     "options": [
+      "all of+noun",
+      "all of+adjective",
+      "all of+pronoun",
+      "all of+verb"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 19,
+     "explain": "by far the worst — превосходная степень.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "He has several injures but his head hurts by far the worst."
+     ],
+     "options": [
+      "positive",
+      "superlative",
+      "negative",
+      "comparative"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 20,
+     "explain": "Постоянные ситуации → Present Simple.",
+     "type": "single",
+     "q": "Permanent situations are described by",
+     "ctx": [],
+     "options": [
+      "present continuous",
+      "present perfect",
+      "present perfect continuous",
+      "present simple"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 21,
+     "explain": "the chance to do something.",
+     "type": "single",
+     "q": "The correct form of the verb",
+     "ctx": [
+      "The course gave Maksat the chance … his writing skill."
+     ],
+     "options": [
+      "to develop",
+      "developing",
+      "develop",
+      "developed"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 22,
+     "explain": "ago в косвенной речи → before.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "Ago in Reported speech"
+     ],
+     "options": [
+      "the day before",
+      "before",
+      "then",
+      "the next day"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 23,
+     "explain": "see somebody do something (без to).",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "We saw a group of immigrants … the country for the first time."
+     ],
+     "options": [
+      "enter",
+      "to entering",
+      "entered",
+      "to enter"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 24,
+     "explain": "tell somebody to do — приказ (command).",
+     "type": "single",
+     "q": "Tell is used for",
+     "ctx": [],
+     "options": [
+      "suggestion",
+      "advice",
+      "apology",
+      "command"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 25,
+     "explain": "ask somebody to do — просьба (request).",
+     "type": "single",
+     "q": "Ask is used for",
+     "ctx": [],
+     "options": [
+      "request",
+      "order",
+      "command",
+      "suggestion"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 26,
+     "explain": "Цель — первым и быстрее всех пройти Антарктиду на лыжах (рекорд).",
+     "type": "single",
+     "q": "The goal of Parker Liautaud was to… .",
+     "ctx": [],
+     "options": [
+      "achieve the feat at the age of twenty",
+      "become a significant figure in the world",
+      "become a significant figure in the media",
+      "break the record for skiing across Antarctica"
+     ],
+     "answer": 3,
+     "passage": "p"
+    },
+    {
+     "n": 27,
+     "explain": "Он хотел привлечь внимание к изменению климата.",
+     "type": "single",
+     "q": "What was his motivation?",
+     "ctx": [],
+     "options": [
+      "To desire of protecting the Earth.",
+      "To raise awareness about climate change.",
+      "To raise awareness about environment.",
+      "To investigate the cause of global warming."
+     ],
+     "answer": 1,
+     "passage": "p"
+    },
+    {
+     "n": 28,
+     "explain": "Внутри коробки температура была ниже нуля, как на полюсе.",
+     "type": "single",
+     "q": "The significance of the glass box full of snow was to … .",
+     "ctx": [],
+     "options": [
+      "raise awareness about environment",
+      "attract someone’s attention",
+      "simulate the freezing conditions",
+      "control outside temperature"
+     ],
+     "answer": 2,
+     "passage": "p"
+    },
+    {
+     "n": 29,
+     "explain": "С юности он увлекался полярными экспедициями.",
+     "type": "single",
+     "q": "His experiences to the South and North Pole show cased… .",
+     "ctx": [],
+     "options": [
+      "his skills and determination",
+      "his contribution to the world",
+      "his valuable knowledge",
+      "his dedication to polar exploration"
+     ],
+     "answer": 3,
+     "passage": "p"
+    },
+    {
+     "n": 30,
+     "explain": "Это был самый быстрый переход до Южного полюса.",
+     "type": "single",
+     "q": "What was the outcome of Parker Liautaud's expedition to the South Pole?",
+     "ctx": [],
+     "options": [
+      "He didn’t achieve his goal.",
+      "He reached the North Pole.",
+      "He was the youngest to reach the North Pole.",
+      "He achieved the fastest human-powered trek."
+     ],
+     "answer": 3,
+     "passage": "p"
+    },
+    {
+     "n": 31,
+     "explain": "Impersonal: It is expected that…; personal: He is expected to…",
+     "type": "match",
+     "q": "Match to the following",
+     "premises": [
+      "Impersonal Passive",
+      "Personal Passive"
+     ],
+     "options": [
+      "People expect that he will win the contest.",
+      "It is expected that he will win the contest.",
+      "He is expected to win the contest.",
+      "They say that he will win the contest."
+     ],
+     "answer": [
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ]
+    },
+    {
+     "n": 32,
+     "explain": "It’s half past ten — безличное; What Jen loves… — cleft.",
+     "type": "match",
+     "q": "Match sentences to followings",
+     "premises": [
+      "It’s half past ten.",
+      "What Jen loves most is going to the park."
+     ],
+     "options": [
+      "impersonal",
+      "interrogative",
+      "cleft",
+      "negative"
+     ],
+     "answer": [
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ]
+    },
+    {
+     "n": 33,
+     "explain": "good — прилагательное, well — наречие.",
+     "type": "match",
+     "q": "Match the followings",
+     "premises": [
+      "good",
+      "well"
+     ],
+     "options": [
+      "adverb",
+      "pronoun",
+      "adjective",
+      "verb"
+     ],
+     "answer": [
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    {
+     "n": 34,
+     "explain": "Меняющаяся ситуация → getting dark; постоянное состояние → live.",
+     "type": "match",
+     "q": "Match the verb tense",
+     "premises": [
+      "changing or developing situation",
+      "permanent states"
+     ],
+     "options": [
+      "It’s getting dark.",
+      "We live in Astana.",
+      "We are living in the hotel now.",
+      "It is going to rain."
+     ],
+     "answer": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ]
+    },
+    {
+     "n": 35,
+     "explain": "It wasn’t John who… — cleft; It looks like… — безличное.",
+     "type": "match",
+     "q": "Match sentences to the types",
+     "premises": [
+      "It wasn’t John who saw an opera last night.",
+      "It looks like John is going to be late."
+     ],
+     "options": [
+      "impersonal",
+      "cleft sentence",
+      "interrogative",
+      "exclamation"
+     ],
+     "answer": [
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    {
+     "n": 36,
+     "explain": "Zero Conditional — общий факт: If + Present, Present. (Платформа засчитала этот вопрос на 1 из 2 баллов, вариант General Conditional скорее всего лишний.)",
+     "type": "multi",
+     "q": "The following sentence is/are",
+     "ctx": [
+      "If I stay up late, I feel awful the next day."
+     ],
+     "options": [
+      "Zero Conditional",
+      "Third Conditional",
+      "First Conditional",
+      "General Conditional",
+      "Mixed Conditional",
+      "Second Conditional"
+     ],
+     "answer": [
+      0
+     ]
+    },
+    {
+     "n": 37,
+     "explain": "Неисчисляемые: milk, sugar, rice.",
+     "type": "multi",
+     "q": "Uncountable noun(s)",
+     "ctx": [],
+     "options": [
+      "Onion",
+      "Milk",
+      "Egg",
+      "Banana",
+      "Sugar",
+      "Rice"
+     ],
+     "answer": [
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "n": 38,
+     "explain": "If only / I wish + Past Perfect — сожаление о прошлом.",
+     "type": "multi",
+     "q": "The correct option (s)",
+     "ctx": [],
+     "options": [
+      "If only I hadn’t lied to my friends.",
+      "I wish I’ll make money.",
+      "If only I don’t miss the party.",
+      "I wish I can speak French.",
+      "I wish I had listened to his suggestions.",
+      "If only I’ll visit more often."
+     ],
+     "answer": [
+      0,
+      4
+     ]
+    },
+    {
+     "n": 39,
+     "explain": "Present Simple: zero conditional и постоянные ситуации.",
+     "type": "multi",
+     "q": "The correct option(s)",
+     "ctx": [
+      "Present simple is used"
+     ],
+     "options": [
+      "happening now",
+      "temporary situations",
+      "zero conditional",
+      "in the near future",
+      "developing situations",
+      "permanent situations"
+     ],
+     "answer": [
+      2,
+      5
+     ]
+    },
+    {
+     "n": 40,
+     "explain": "По карте: парк на западе, железная дорога рядом с центром, река проходит через город.",
+     "type": "multi",
+     "q": "True statement(s) according to the map",
+     "ctx": [],
+     "image": "map_test5.png",
+     "options": [
+      "Housing estate is far from the line.",
+      "Golf course and park are in the west.",
+      "Railway line is close to the city centre.",
+      "River runs through the town.",
+      "Industrial estate is next to golf park.",
+      "There is no access to the city centre."
+     ],
+     "answer": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mt6",
+   "title": "Пробный тест 6",
+   "subtitle": "Формат ЕНТ",
+   "passages": {
+    "p": [
+     "How useful is travelling",
+     "Travelling has long been considered a leisure activity, but it is much more than just visiting new places. It provides a powerful means for personal growth and learning. First and foremost, travelling broadens one's perspective. When individuals immerse themselves in new cultures and environments, they gain a deeper understanding of diverse lifestyles, traditions, and viewpoints. This exposure often challenges preconceived notions and promotes empathy and open-mindedness.\nAdditionally, travelling helps develop problem-solving and adaptability skills. Being in a foreign environment can present unexpected situations, from navigating transportation in a new city to dealing with language barriers. Such experiences teach travelers to think quickly and find creative solutions, enhancing their resilience and confidence. Moreover, these challenges often become memorable stories and valuable life lessons.\nBeyond personal development, travelling can be a gateway to self-discovery. Time spent away from familiar surroundings allows individuals to reflect on their lives, aspirations, and priorities. They may discover new hobbies or interests, such as photography or gastronomy, or even decide on new career paths inspired by what they experience abroad.\nFinally, travelling fosters social connections which is indeed vital. Meeting people from different backgrounds, whether fellow travelers or locals, often results in meaningful friendships and professional networks. These connections can enrich a person's social and professional life long after the trip is over. In essence, travelling is a multifaceted experience that transforms individuals by broadening their perspectives, enhancing skills, fostering self-discovery, and building relationships."
+    ]
+   },
+   "questions": [
+    {
+     "n": 1,
+     "explain": "such + a/an + adjective + noun.",
+     "type": "single",
+     "q": "Complete the sentence with correct word",
+     "ctx": [
+      "Ainur is ... an intelligent student in the group."
+     ],
+     "options": [
+      "only",
+      "what",
+      "one",
+      "such"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 2,
+     "explain": "confused — растерянный, запутавшийся.",
+     "type": "single",
+     "q": "The right variant of the word",
+     "ctx": [
+      "He was ... because the map of the city was too hard to understand."
+     ],
+     "options": [
+      "confused",
+      "bored",
+      "lucky",
+      "shy"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 3,
+     "explain": "All + существительное во мн. числе; each/every — с ед. числом.",
+     "type": "single",
+     "q": "The correct determiner",
+     "ctx": [
+      "... children deserve encouragement."
+     ],
+     "options": [
+      "Each",
+      "Every",
+      "All",
+      "None"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 4,
+     "explain": "concentrate on — сосредоточиться на.",
+     "type": "single",
+     "q": "The correct dependent preposition",
+     "ctx": [
+      "I can't ... my work with all that noise."
+     ],
+     "options": [
+      "interested in",
+      "complain about",
+      "concentrate on",
+      "aware of"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 5,
+     "explain": "in its path — на своём пути.",
+     "type": "single",
+     "q": "The correct preposition",
+     "ctx": [
+      "The tsunami destroyed everything ... its path."
+     ],
+     "options": [
+      "at",
+      "for",
+      "in",
+      "of"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 6,
+     "explain": "as + прилагательное + as: supportive.",
+     "type": "single",
+     "q": "The correct variant",
+     "ctx": [
+      "Be as ... as possible towards kids."
+     ],
+     "options": [
+      "supported",
+      "support",
+      "supporter",
+      "supportive"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 7,
+     "explain": "Farm life — ед. число, общий факт → starts.",
+     "type": "single",
+     "q": "Complete the sentence",
+     "ctx": [
+      "Farm life ... early."
+     ],
+     "options": [
+      "start",
+      "starts",
+      "have started",
+      "starting"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 8,
+     "explain": "though в конце предложения = однако.",
+     "type": "single",
+     "q": "Suitable conjunction",
+     "ctx": [
+      "It was raining heavily. The game took place, ... ."
+     ],
+     "options": [
+      "while",
+      "despite",
+      "in spite",
+      "though"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 9,
+     "explain": "Исчисляемое в ед. числе в отрицании → a keyboard.",
+     "type": "single",
+     "q": "Correct article",
+     "ctx": [
+      "This computer hasn't got ... keyboard."
+     ],
+     "options": [
+      "zero",
+      "some",
+      "a",
+      "an"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 10,
+     "explain": "dis- + agree + -ment → disagreement.",
+     "type": "single",
+     "q": "Noun with prefix",
+     "ctx": [],
+     "options": [
+      "arragement",
+      "apperance",
+      "disagreement",
+      "relationship"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 11,
+     "explain": "accidents — мн. число → are caused.",
+     "type": "single",
+     "q": "The correct passive",
+     "ctx": [
+      "Many accidents ... ... by dangerous driving."
+     ],
+     "options": [
+      "is caused",
+      "are caused",
+      "were cause",
+      "was caused"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 12,
+     "explain": "Отрицательный приказ → told us not to.",
+     "type": "single",
+     "q": "The correct form of the verb",
+     "ctx": [
+      "\"Don't touch\" he said to us. He ... ... touch."
+     ],
+     "options": [
+      "told us not to",
+      "said us didn't",
+      "told us don't",
+      "said us not"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 13,
+     "explain": "when — для времени.",
+     "type": "single",
+     "q": "In relative clauses we use WHEN for",
+     "ctx": [],
+     "options": [
+      "people",
+      "time",
+      "reason",
+      "place"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 14,
+     "explain": "Third Conditional: в реальности всё наоборот → написал и встретил.",
+     "type": "single",
+     "q": "The correct explanation",
+     "ctx": [
+      "If I hadn't texted him, I wouldn't have met him on time."
+     ],
+     "options": [
+      "I texted him and I didn't meet him.",
+      "I didn't text him and I didn't meet him.",
+      "I texted him and I met him.",
+      "I didn't text him and I met him."
+     ],
+     "answer": 2
+    },
+    {
+     "n": 15,
+     "explain": "she + doesn't + V; двойное отрицание недопустимо.",
+     "type": "single",
+     "q": "The correct negative sentence",
+     "ctx": [],
+     "options": [
+      "I not get up early at the weekend.",
+      "He don't go to football on Mondays.",
+      "She doesn't eat sea food.",
+      "They don't walk to school never."
+     ],
+     "answer": 2
+    },
+    {
+     "n": 16,
+     "explain": "В косвенном вопросе прямой порядок слов: where the bank is.",
+     "type": "single",
+     "q": "The correct sentence in the Reported Speech",
+     "ctx": [],
+     "options": [
+      "Could you tell me where the nearest bank is?",
+      "I wonder where are my keys.",
+      "Do you know what is the latest news?",
+      "She wants to know how can she get to the airport."
+     ],
+     "answer": 0
+    },
+    {
+     "n": 17,
+     "explain": "goose — geese.",
+     "type": "single",
+     "q": "Irregular plural",
+     "ctx": [],
+     "options": [
+      "sport",
+      "goose",
+      "boy",
+      "video"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 18,
+     "explain": "apart from = except for.",
+     "type": "single",
+     "q": "The right synonymous expression",
+     "ctx": [
+      "Everyone in the class laughed apart from the teacher."
+     ],
+     "options": [
+      "notwithstanding",
+      "without",
+      "unless",
+      "except for"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 19,
+     "explain": "В отрицании → any.",
+     "type": "single",
+     "q": "The correct option",
+     "ctx": [
+      "We didn't buy ... flowers."
+     ],
+     "options": [
+      "some",
+      "no",
+      "none",
+      "any"
+     ],
+     "answer": 3
+    },
+    {
+     "n": 20,
+     "explain": "by herself — одна, сама.",
+     "type": "single",
+     "q": "The right variant",
+     "ctx": [
+      "The princess lived in that huge castle ... herself."
+     ],
+     "options": [
+      "in",
+      "on",
+      "by",
+      "with"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 21,
+     "explain": "sunlight = sun + light (существительное); остальные — прилагательные или словосочетание.",
+     "type": "single",
+     "q": "Compound noun",
+     "ctx": [],
+     "options": [
+      "well-known",
+      "old-fashioned",
+      "sunlight",
+      "fresh food"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 22,
+     "explain": "Let’s … → suggest + -ing.",
+     "type": "single",
+     "q": "The correct sentence in the Reported speech",
+     "ctx": [
+      "\"Let's raise some money for charity\" she said."
+     ],
+     "options": [
+      "She suggested raising some money for charity.",
+      "She complained about raising some money for charity.",
+      "She refused to raise money for charity.",
+      "She raised some money for charity."
+     ],
+     "answer": 0
+    },
+    {
+     "n": 23,
+     "explain": "when — время.",
+     "type": "single",
+     "q": "Relative pronoun is for",
+     "ctx": [
+      "Summer is the season when I go on holiday."
+     ],
+     "options": [
+      "possession",
+      "reason",
+      "time",
+      "place"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 24,
+     "explain": "Present Perfect Continuous → Past Perfect Continuous.",
+     "type": "single",
+     "q": "The correct Reported speech",
+     "ctx": [
+      "\"I've been working all morning\" said Aisana."
+     ],
+     "options": [
+      "Aisana said that she had been working all morning.",
+      "Aisana said that she had working all morning.",
+      "Aisana says that she had been worked all morning.",
+      "Aisana said that she has been working all morning."
+     ],
+     "answer": 0
+    },
+    {
+     "n": 25,
+     "explain": "others — другие (без существительного).",
+     "type": "single",
+     "q": "Correct determiner",
+     "ctx": [
+      "Two of my friends want to go to the theatre but ... wanted to go to the cinema."
+     ],
+     "options": [
+      "another",
+      "every",
+      "others",
+      "each"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 26,
+     "explain": "Весь текст о пользе путешествий.",
+     "type": "single",
+     "q": "The text is mainly about ... of travelling.",
+     "ctx": [],
+     "options": [
+      "challenges",
+      "demerits",
+      "benefits",
+      "difficulties"
+     ],
+     "answer": 2,
+     "passage": "p"
+    },
+    {
+     "n": 27,
+     "explain": "1-й абзац: travelling broadens one’s perspective.",
+     "type": "single",
+     "q": "Understanding other cultures is an example of the benefit-...",
+     "ctx": [],
+     "options": [
+      "broadening one's outlook",
+      "social communication",
+      "problem-solving",
+      "adaptability skills"
+     ],
+     "answer": 0,
+     "passage": "p"
+    },
+    {
+     "n": 28,
+     "explain": "2-й абзац: problem-solving and adaptability, creative solutions.",
+     "type": "single",
+     "q": "The text says, dealing with difficulties of a foreign language can improve one's ...",
+     "ctx": [],
+     "options": [
+      "social skills and interaction",
+      "creative and adaptability skills",
+      "communication skills",
+      "physical fitness"
+     ],
+     "answer": 1,
+     "passage": "p"
+    },
+    {
+     "n": 29,
+     "explain": "3-й абзац: self-discovery.",
+     "type": "single",
+     "q": "Time spent travelling can mainly improve one's ...",
+     "ctx": [],
+     "options": [
+      "technical skills",
+      "critical thinking",
+      "knowledge of oneself",
+      "self-defense"
+     ],
+     "answer": 2,
+     "passage": "p"
+    },
+    {
+     "n": 30,
+     "explain": "4-й абзац: social connections, which is indeed vital.",
+     "type": "single",
+     "q": "The text mentions ... as a crucial merit of travelling.",
+     "ctx": [],
+     "options": [
+      "acquiring new contacts",
+      "gaining linguistic skills",
+      "printing travel photos",
+      "comparing cultures"
+     ],
+     "answer": 0,
+     "passage": "p"
+    },
+    {
+     "n": 31,
+     "explain": "since + длительность → Present Perfect Continuous; результат → Present Perfect.",
+     "type": "match",
+     "q": "Match the correct tenses",
+     "premises": [
+      "We have been working on it since September.",
+      "I have done my part of the project."
+     ],
+     "options": [
+      "Present Perfect",
+      "Present Perfect Continuous",
+      "Future Continuous",
+      "Past Simple"
+     ],
+     "answer": [
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    {
+     "n": 32,
+     "explain": "was being recorded — Past Continuous Passive; has been postponed — Present Perfect Passive.",
+     "type": "match",
+     "q": "Match appropriate passive forms",
+     "premises": [
+      "Past continuous",
+      "Present Perfect"
+     ],
+     "options": [
+      "The meeting has been postponed.",
+      "Someone was cleaning the room when I arrived.",
+      "I didn't realise that our conversation was being recorded.",
+      "It had been cleaned on Monday by teachers."
+     ],
+     "answer": [
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    {
+     "n": 33,
+     "explain": "a great deal of + неисчисляемое; a couple of + мн. число.",
+     "type": "match",
+     "q": "Match the correct quantifier to the sentence",
+     "premises": [
+      "These games take up ... of computer's memory.",
+      "... my friends don't play computer games."
+     ],
+     "options": [
+      "a couple of",
+      "a great deal",
+      "every deal",
+      "each couple"
+     ],
+     "answer": [
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    {
+     "n": 34,
+     "explain": "needs to be + V3; lose time + -ing.",
+     "type": "match",
+     "q": "Match the correct verbs with the sentences",
+     "premises": [
+      "The coffee maker needs to be ... .",
+      "They lost a lot of time ... the problems with the computer network."
+     ],
+     "options": [
+      "repair",
+      "repairing",
+      "done repair",
+      "repaired"
+     ],
+     "answer": [
+      [
+       3
+      ],
+      [
+       1
+      ]
+     ]
+    },
+    {
+     "n": 35,
+     "explain": "shall → would в косвенной речи; where to keep — инфинитив после вопросительного слова.",
+     "type": "match",
+     "q": "Match the correct variant",
+     "premises": [
+      "Where shall we go for it? She asked where ... it.",
+      "Where can I keep it? She asked where ... it."
+     ],
+     "options": [
+      "we would go for",
+      "to keep",
+      "can she keep",
+      "we shall go for"
+     ],
+     "answer": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ]
+    },
+    {
+     "n": 36,
+     "explain": "Нужно вопросительное слово-дополнение: what, who, which.",
+     "type": "multi",
+     "q": "The correct variant(s)",
+     "ctx": [
+      "... did you see in the cave?"
+     ],
+     "options": [
+      "Why not",
+      "Which",
+      "What",
+      "Whose",
+      "Where",
+      "Who"
+     ],
+     "answer": [
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "n": 37,
+     "explain": "don’t need to / don’t have to + V; ought to, has to (he), must без to.",
+     "type": "multi",
+     "q": "Complete the sentence",
+     "ctx": [
+      "You ... lose weight."
+     ],
+     "options": [
+      "ought",
+      "don't need to",
+      "has to",
+      "don't have to",
+      "must to",
+      "shouldn't to"
+     ],
+     "answer": [
+      1,
+      3
+     ]
+    },
+    {
+     "n": 38,
+     "explain": "Времени: as long as, every time, the moment that; whereas — контраст, provided that — условие.",
+     "type": "multi",
+     "q": "Correct time clause(s)",
+     "ctx": [],
+     "options": [
+      "as long as",
+      "whereas",
+      "every time",
+      "the moment that",
+      "if only",
+      "provided that"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "n": 39,
+     "explain": "remember и stop употребляются и с -ing, и с to (с разным смыслом).",
+     "type": "multi",
+     "q": "Underlined verb(s) is/are followed both by gerund and to infinitive",
+     "ctx": [
+      "I promised not to tell your secret.",
+      "I remember meeting you at Miras's party.",
+      "Maksat often pretends to be ill.",
+      "Stop laughing at me!",
+      "I'm fed up with doing housework.",
+      "I'm looking forward to seeing my friends."
+     ],
+     "options": [
+      "promised",
+      "remember",
+      "pretends",
+      "Stop",
+      "fed up with",
+      "looking forward to"
+     ],
+     "answer": [
+      1,
+      3
+     ]
+    },
+    {
+     "n": 40,
+     "explain": "Записаться нужно до пятничного обеда, иначе занятия выберут за них.",
+     "type": "multi",
+     "q": "The notice board gives information",
+     "ctx": [
+      "Activity School Notice Board: \"Please sign up for next week's afternoon activities before Friday lunchtime. If you don't do this, we will select activities for you.\""
+     ],
+     "options": [
+      "They will have to work in the afternoons next week.",
+      "If they don't choose, the activities will be selected for them.",
+      "They will be available to choose the activities after Friday.",
+      "The next week's activities should be chosen this Friday.",
+      "They won't be available to sign up next week.",
+      "They have a chance to make decision the whole Friday."
+     ],
+     "answer": [
+      1,
+      3
+     ]
+    }
+   ]
   }
  ]
 };
